@@ -1,0 +1,232 @@
+{
+  "source": {
+    "cached_lift_mm": 400.4404,
+    "cached_lift_note": "Saved command/cache only; not live encoder measurement",
+    "sha256": {
+      "meshes/chassis/base_link.STL": "92cb7344577bbc0876533b2c63d5f6cf1076004e48281b6964268a3b38795df3",
+      "meshes/chassis/front_left_wheel.STL": "bcae644e6d7e4368218aadf81309fe82def612599db8c618d034bdb3f8f08643",
+      "meshes/chassis/front_right_wheel.STL": "afbe49dff56dac0ea0b8a7c917c3086e788d79b66ba4993d1275511792f88a76",
+      "meshes/chassis/lift_carriage.STL": "5aaaa1d5c05aec651f1d11b951e55ac76239c7bcb9922760cf62ff875c4e99e0",
+      "meshes/chassis/lift_column.STL": "415d0c761f438804521f08573ecc63481a914428a4f84f4fc8c273a3632cb0d3",
+      "meshes/chassis/rear_left_wheel.STL": "3bc79153040fa2b75d95d3056340bb22956fff54a968611d0407e1d86653c21e",
+      "meshes/chassis/rear_right_wheel.STL": "c1f8994047065d821aa49c04afb8f904019ba4d209552a56fd1a157d7df1b913",
+      "meshes/s1/1_Link.STL": "1b4f232081b10af30db2c2b94bf3c8bfe98f5550acd57d8a4136918439a61a33",
+      "meshes/s1/2_Link.STL": "fc555ce0d9c6bf213690cc1a4eb10e85d31bfa89c9cc4aa6a4e8ac5fa8b81018",
+      "meshes/s1/3_Link.STL": "6f95d3b7ce402723b812f3ddf9232c04ae8ae130ec8d14d2b553f347b7ca2b3d",
+      "meshes/s1/4_Link.STL": "961746b36352022e773b90009d65af075393bd36e79aa8c14f0650c8f691684a",
+      "meshes/s1/5_Link.STL": "e2091e81126ad7d6741a4d75e04ccf46b219d0164f0220d381d529335ded3821",
+      "meshes/s1/6_Link.STL": "cf1941fad6bb6e388667ebbef1c97ca1d1f38c8a5e22761a5d303941dfa9ae65",
+      "meshes/s1/7_1_Link.STL": "a44093f4eed5945288d191af5e6489419e449d3db08c0e44c2db65415f40a973",
+      "meshes/s1/7_2_Link.STL": "4fa50b4b35552e195eaad6f37674af86ff58c89b9d782cc8b5abe9e3e5ce1256",
+      "meshes/s1/base_link.STL": "c6509322cfe5a379d0f38788d76054754ac1c60b8493989c63847f8bbdc0a8fa",
+      "urdf/camera_mounts.xacro": "7700ba18806d567ddb2904ed6bccea63ff668617ef7b5d40700b57eac1ee515e",
+      "urdf/robot.urdf": "4ed75da4397643abcb0ae190194299882c68298adf96526a5de85561c1283d2b",
+      "urdf/robot.urdf.xacro": "f56ff15fc0609f0e66d1d865f1748280e4b2d1e9e35db4e01492e8173a3d36fc",
+      "urdf/s1_arm.xacro": "f383e61c43ef205b5befd540353f842b9b830470dd8db5d2852ee15cfcd5435e",
+      "urdf/tool_points.xacro": "9a1808d28fa35caf5d39389c63aa4cf40cfd86014eb6825cddeb0a5e86dcbde4"
+    }
+  },
+  "config": {
+    "robot": "Wheeltec cart with two S1 arms",
+    "worker": "left",
+    "observer": "right",
+    "base_spacing_m": 0.235,
+    "lift_extension_m": 0.4004404,
+    "lift_source": "Saved cart height file, not a live measurement; lift remains fixed during trials",
+    "table_height_relative_to_arm_base_m": 0.0,
+    "table_front_edge_x_m": 0.15,
+    "target_center_xy_m": [
+      0.22,
+      0.0
+    ],
+    "worker_start_xyz_m": [
+      0.22,
+      0.04,
+      0.15
+    ],
+    "focus_xyz_m": [
+      0.22,
+      0.0,
+      0.075
+    ],
+    "initial_optical_down_deg": 30.0,
+    "column_clearance_m": 0.015,
+    "cross_arm_clearance_m": 0.005,
+    "observer_local_translation_limit_m": 0.045,
+    "observer_local_rotation_limit_deg": 20.0,
+    "table_note": "User requested approximately arm-base height; exact equality is the current simulation assumption. Cart parked, lift locked. World origin is midway between arm bases on tabletop plane."
+  },
+  "source_link_mapping": {
+    "base_link": "cart_base_link",
+    "front_left_wheel": "cart_front_left_wheel",
+    "front_right_wheel": "cart_front_right_wheel",
+    "rear_left_wheel": "cart_rear_left_wheel",
+    "rear_right_wheel": "cart_rear_right_wheel",
+    "lift_column": "cart_lift_column",
+    "lift_carriage": "cart_lift_carriage",
+    "left_base_link": "base_link",
+    "left_1_Link": "link1",
+    "left_2_Link": "link2",
+    "left_3_Link": "link3",
+    "left_4_Link": "link4",
+    "left_5_Link": "link5",
+    "left_6_Link": "link6_flange",
+    "left_7_1_Link": "link7",
+    "left_7_2_Link": "link8",
+    "right_base_link": "obs_base_link",
+    "right_1_Link": "obs_link1",
+    "right_2_Link": "obs_link2",
+    "right_3_Link": "obs_link3",
+    "right_4_Link": "obs_link4",
+    "right_5_Link": "obs_link5",
+    "right_6_Link": "obs_link6_flange",
+    "right_7_1_Link": "obs_link7",
+    "right_7_2_Link": "obs_link8"
+  },
+  "world_from_chassis_translation_m": [
+    -0.12470300000000001,
+    -0.00014951000000000547,
+    -0.6116353999999999
+  ],
+  "arm_bases_world_m": {
+    "left": [
+      0.0,
+      0.1175,
+      0.0
+    ],
+    "right": [
+      0.0,
+      -0.1175,
+      0.0
+    ]
+  },
+  "task_translation_native_m": [
+    0.05945354816873211,
+    -2.263276983755988e-05,
+    1.104858751401938e-05
+  ],
+  "task_rotation_native": [
+    [
+      6.123233995736766e-17,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0,
+      6.123233995736766e-17
+    ]
+  ],
+  "worker_grasp_point_native_m": [
+    0.1494535481687321,
+    -2.263276983755988e-05,
+    1.104858751402489e-05
+  ],
+  "camera_mounts": {
+    "": {
+      "translation_task_m": [
+        -0.07423077811109288,
+        0.0009407078403527703,
+        0.001305560639843319
+      ],
+      "rotation_task": [
+        [
+          0.030455786334760922,
+          -0.9067479632251504,
+          -0.42057172547114097
+        ],
+        [
+          -0.9989402907052873,
+          -0.013085880401974571,
+          -0.044125450023100185
+        ],
+        [
+          0.03450711063487182,
+          0.42146991698239455,
+          -0.9061856147580837
+        ]
+      ]
+    },
+    "obs_": {
+      "translation_task_m": [
+        -0.06607840469261275,
+        0.00960764274476544,
+        0.02991165716119067
+      ],
+      "rotation_task": [
+        [
+          0.011478488542584474,
+          -0.9031138334767471,
+          -0.4292477700393002
+        ],
+        [
+          -0.9997290778191688,
+          -0.0016720269224418608,
+          -0.023215841333131877
+        ],
+        [
+          0.020248833635848805,
+          0.429397960066073,
+          -0.9028883522493149
+        ]
+      ]
+    }
+  },
+  "attachment_collision_exclusions": [
+    [
+      "base_link",
+      "cart_lift_carriage"
+    ],
+    [
+      "link1",
+      "cart_lift_carriage"
+    ],
+    [
+      "obs_base_link",
+      "cart_lift_carriage"
+    ],
+    [
+      "obs_link1",
+      "cart_lift_carriage"
+    ]
+  ],
+  "collision_note": "Source meshes rendered unchanged; MuJoCo convex hulls used for physical collision. Cart parked; lift locked at scenario height.",
+  "virtual_gripper_features_task_m": {
+    "green": [
+      0.045,
+      -0.045,
+      -0.055
+    ],
+    "blue": [
+      0.045,
+      0.045,
+      -0.055
+    ],
+    "red": [
+      -0.047,
+      -0.03,
+      -0.085
+    ],
+    "yellow": [
+      -0.047,
+      0.03,
+      -0.085
+    ],
+    "lime": [
+      0,
+      -0.093,
+      -0.075
+    ],
+    "pink": [
+      0,
+      0.093,
+      -0.075
+    ]
+  },
+  "visual_features_note": "Synthetic rigid colored features; green/blue moved to observer-facing palm side. Not source hardware fixtures."
+}

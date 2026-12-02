@@ -1,0 +1,126 @@
+{
+  "robot": "S1",
+  "views": [
+    {
+      "id": "e30",
+      "label": "Cart235 initial30deg",
+      "elevation_deg": 30,
+      "azimuth_deg": -150,
+      "distance_m": 0.3,
+      "q_rad": [
+        1.6356378086729226,
+        0.11908755880800156,
+        0.9352576452192534,
+        1.349010687337648,
+        0.5468367960706083,
+        -1.043976144236947
+      ],
+      "observer_opening_mm": 0
+    }
+  ],
+  "candidates": {
+    "e30": [
+      {
+        "id": "e30",
+        "label": "Cart235 initial30deg",
+        "elevation_deg": 30,
+        "azimuth_deg": -150,
+        "distance_m": 0.3,
+        "q_rad": [
+          1.6356378086729226,
+          0.11908755880800156,
+          0.9352576452192534,
+          1.349010687337648,
+          0.5468367960706083,
+          -1.043976144236947
+        ],
+        "observer_opening_mm": 0
+      }
+    ]
+  },
+  "worker_initial_q_rad": [
+    -0.3397013598450241,
+    1.5930788230034876,
+    1.4112370768972242,
+    1.3895332171938428,
+    -0.0016410733241969313,
+    -0.3379531376496379
+  ],
+  "focus_xyz_m": [
+    0.22,
+    0.0,
+    0.075
+  ],
+  "chosen": {
+    "azimuth_deg": -150,
+    "roll_deg": 90,
+    "distance_m": 0.3,
+    "q_rad": [
+      1.6356378086729226,
+      0.11908755880800156,
+      0.9352576452192534,
+      1.349010687337648,
+      0.5468367960706083,
+      -1.043976144236947
+    ],
+    "rigid_inliers": 3,
+    "object_features": 3,
+    "target_confidence": 0.9390904442521838,
+    "clearance": {
+      "safe": true,
+      "reason": null,
+      "column_clearance_m": 0.02123414447234266,
+      "cross_arm_clearance_m": 0.06202218448886654,
+      "contacts": []
+    }
+  },
+  "search": [
+    {
+      "azimuth_deg": -150,
+      "roll_deg": 90,
+      "distance_m": 0.26,
+      "q_rad": [
+        1.9268357566910084,
+        0.11536639530008544,
+        0.8456107461136866,
+        1.395571370915457,
+        0.7888542533277987,
+        -0.8324145219738732
+      ],
+      "rigid_inliers": 3,
+      "object_features": 3,
+      "target_confidence": 0.9551329747610396,
+      "clearance": {
+        "safe": true,
+        "reason": null,
+        "column_clearance_m": 0.02123414447234266,
+        "cross_arm_clearance_m": 0.031154840513193057,
+        "contacts": []
+      }
+    },
+    {
+      "azimuth_deg": -150,
+      "roll_deg": 90,
+      "distance_m": 0.3,
+      "q_rad": [
+        1.6356378086729226,
+        0.11908755880800156,
+        0.9352576452192534,
+        1.349010687337648,
+        0.5468367960706083,
+        -1.043976144236947
+      ],
+      "rigid_inliers": 3,
+      "object_features": 3,
+      "target_confidence": 0.9390904442521838,
+      "clearance": {
+        "safe": true,
+        "reason": null,
+        "column_clearance_m": 0.02123414447234266,
+        "cross_arm_clearance_m": 0.06202218448886654,
+        "contacts": []
+      }
+    }
+  ],
+  "source": "Cart235 real mounting and integrated D405 extrinsic; both-arm IK plus actual mast/cross-arm clearance"
+}

@@ -1,0 +1,340 @@
+{
+  "source_urdf_sha256": "11b8f6ad0a9ec6ad0ec36f974115c9b52718a9159222c8a4c92530a31f071006",
+  "body_mapping": {
+    "base_link": "base_link",
+    "1_Link": "link1",
+    "2_Link": "link2",
+    "3_Link": "link3",
+    "4_Link": "link4",
+    "5_Link": "link5",
+    "6_Link": "link6_flange",
+    "gripper_base": "link6_gripper_base",
+    "7_1_Link": "link7",
+    "7_2_Link": "link8"
+  },
+  "joint_mapping": {
+    "1joint": "joint1",
+    "2joint": "joint2",
+    "3joint": "joint3",
+    "4joint": "joint4",
+    "5joint": "joint5",
+    "6joint": "joint6",
+    "7_1_joint": "joint7",
+    "7_2_joint": "joint8"
+  },
+  "finger_native_q2_equals_minus_model_joint8": true,
+  "tcp_flange_m": [
+    0.115,
+    0,
+    0
+  ],
+  "base_z_m": 0.03425,
+  "arms": {
+    "worker": {
+      "exclusions_from_sdk_srdf": [
+        {
+          "body1": "link1",
+          "body2": "link2",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "link1",
+          "body2": "link3",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link1",
+          "body2": "base_link",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "link2",
+          "body2": "link3",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "link2",
+          "body2": "base_link",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link3",
+          "body2": "link4",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "link3",
+          "body2": "link5",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link3",
+          "body2": "link6_flange",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link3",
+          "body2": "link7",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link3",
+          "body2": "link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link3",
+          "body2": "link6_gripper_base",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link4",
+          "body2": "link5",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "link4",
+          "body2": "link6_flange",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link4",
+          "body2": "link7",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link4",
+          "body2": "link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link4",
+          "body2": "link6_gripper_base",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link5",
+          "body2": "link6_flange",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "link5",
+          "body2": "link7",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link5",
+          "body2": "link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link5",
+          "body2": "link6_gripper_base",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link6_flange",
+          "body2": "link7",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link6_flange",
+          "body2": "link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link6_flange",
+          "body2": "link6_gripper_base",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "link7",
+          "body2": "link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "link7",
+          "body2": "link6_gripper_base",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "link8",
+          "body2": "link6_gripper_base",
+          "source_reason": "Adjacent"
+        }
+      ]
+    },
+    "obs_": {
+      "exclusions_from_sdk_srdf": [
+        {
+          "body1": "obs_link1",
+          "body2": "obs_link2",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "obs_link1",
+          "body2": "obs_link3",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link1",
+          "body2": "obs_base_link",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "obs_link2",
+          "body2": "obs_link3",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "obs_link2",
+          "body2": "obs_base_link",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link3",
+          "body2": "obs_link4",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "obs_link3",
+          "body2": "obs_link5",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link3",
+          "body2": "obs_link6_flange",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link3",
+          "body2": "obs_link7",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link3",
+          "body2": "obs_link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link3",
+          "body2": "obs_link6_gripper_base",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link4",
+          "body2": "obs_link5",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "obs_link4",
+          "body2": "obs_link6_flange",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link4",
+          "body2": "obs_link7",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link4",
+          "body2": "obs_link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link4",
+          "body2": "obs_link6_gripper_base",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link5",
+          "body2": "obs_link6_flange",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "obs_link5",
+          "body2": "obs_link7",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link5",
+          "body2": "obs_link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link5",
+          "body2": "obs_link6_gripper_base",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link6_flange",
+          "body2": "obs_link7",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link6_flange",
+          "body2": "obs_link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link6_flange",
+          "body2": "obs_link6_gripper_base",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "obs_link7",
+          "body2": "obs_link8",
+          "source_reason": "Never"
+        },
+        {
+          "body1": "obs_link7",
+          "body2": "obs_link6_gripper_base",
+          "source_reason": "Adjacent"
+        },
+        {
+          "body1": "obs_link8",
+          "body2": "obs_link6_gripper_base",
+          "source_reason": "Adjacent"
+        }
+      ]
+    }
+  },
+  "marker_offsets_from_tcp_task": {
+    "green": [
+      -0.047,
+      -0.055,
+      -0.055
+    ],
+    "blue": [
+      -0.047,
+      0.055,
+      -0.055
+    ],
+    "red": [
+      -0.047,
+      -0.03,
+      -0.085
+    ],
+    "yellow": [
+      -0.047,
+      0.03,
+      -0.085
+    ],
+    "lime": [
+      0,
+      -0.093,
+      -0.075
+    ],
+    "pink": [
+      0,
+      0.093,
+      -0.075
+    ]
+  },
+  "collision_approximation": "MuJoCo convex hull per original URDF collision mesh; render meshes unchanged.",
+  "native_finger_q_range_m": [
+    0,
+    0.05
+  ],
+  "nominal_closed_gap_m": 0.0005
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "camera_fk_poses_checked": 100,
+  "max_camera_frame_difference": 0.0,
+  "dense_final20mm_samples": 8,
+  "max_actual_cartesian_sample_gap_m": 0.0028570336658581374,
+  "final_cartesian_error_m": 1.7601215492530642e-05,
+  "low_confidence_prevents_closure": true
+}

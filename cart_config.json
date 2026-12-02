@@ -1,0 +1,30 @@
+{
+  "robot": "Wheeltec cart with two S1 arms",
+  "worker": "left",
+  "observer": "right",
+  "base_spacing_m": 0.235,
+  "lift_extension_m": 0.4004404,
+  "lift_source": "Saved cart height file, not a live measurement; lift remains fixed during trials",
+  "table_height_relative_to_arm_base_m": 0.0,
+  "table_front_edge_x_m": 0.15,
+  "target_center_xy_m": [
+    0.22,
+    0.0
+  ],
+  "worker_start_xyz_m": [
+    0.22,
+    0.04,
+    0.15
+  ],
+  "focus_xyz_m": [
+    0.22,
+    0.0,
+    0.075
+  ],
+  "initial_optical_down_deg": 30.0,
+  "column_clearance_m": 0.015,
+  "cross_arm_clearance_m": 0.005,
+  "observer_local_translation_limit_m": 0.045,
+  "observer_local_rotation_limit_deg": 20.0,
+  "table_note": "User requested approximately arm-base height; exact equality is the current simulation assumption. Cart parked, lift locked. World origin is midway between arm bases on tabletop plane."
+}

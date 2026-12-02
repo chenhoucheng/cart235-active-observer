@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+cart_inputs/
+s1_inputs/
+models/s1_robot.xml
+models/cart_assets/
+models/s1_assets/
+joint_compare_results*/

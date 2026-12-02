@@ -1,0 +1,28 @@
+{
+  "robot": "S1",
+  "initial_view": "e30",
+  "initial_pitch_deg": 30,
+  "shapes": [
+    "cuboid",
+    "cube",
+    "cylinder",
+    "capsule"
+  ],
+  "worker_profile": "t10mm_r3deg",
+  "observer_profile": "o10mm_r3deg",
+  "worker_error": [
+    10.0,
+    3.0
+  ],
+  "observer_error": [
+    10.0,
+    3.0
+  ],
+  "observer_opening_mm": 0,
+  "method": "proactive",
+  "formal_trials_per_group": 50,
+  "active_local_view_adjustment": true,
+  "algorithm": "S1_D405_geometric_stereo_proxy_v15",
+  "camera_mount": "Provisional prior offset in S1 task frame, not S1 handeye measurement",
+  "camera": "D405"
+}

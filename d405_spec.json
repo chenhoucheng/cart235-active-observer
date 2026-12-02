@@ -1,0 +1,50 @@
+{
+  "model": "RealSense D405",
+  "verified_date_Asia_Shanghai": "2026-11-29",
+  "sources": {
+    "product": "https://www.realsenseai.com/products/stereo-depth-camera-d405/",
+    "datasheet": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+    "nominal_frame_geometry": "https://raw.githubusercontent.com/realsenseai/realsense-ros/ros2-master/realsense2_description/urdf/_d405.urdf.xacro",
+    "disparity_reference": "https://dev.realsenseai.com/docs/white-paper-subpixel-linearity-improvement-for-intel-realsense-depth-cameras/"
+  },
+  "official": {
+    "max_resolution": [1280, 720],
+    "max_depth_fps": 90,
+    "selected_resolution": [848, 480],
+    "selected_stream_fps": 60,
+    "selected_mode_min_depth_m": 0.07,
+    "ideal_range_m": [0.07, 0.5],
+    "nominal_left_fov_deg": [87, 58],
+    "datasheet_shared_depth_fov_at_0_2m_deg": [84, 58],
+    "baseline_m": 0.018,
+    "body_width_height_depth_m": [0.042, 0.042, 0.023],
+    "mass_kg": 0.06,
+    "shutter": "global",
+    "rgb_source": "left imager with ISP; nominal color and depth origins coincide",
+    "infrared_projector": false,
+    "accuracy_bound_relative": 0.02,
+    "spatial_rms_bound_relative": 0.01,
+    "temporal_noise_bound_relative": 0.005,
+    "quality_conditions": "Datasheet <=0.5m,80%ROI,textured target,typical250lux; bounds are not Gaussian noise distributions."
+  },
+  "simulation": {
+    "control_hz": 20,
+    "process_every_camera_frames": 3,
+    "depth_working_range_m": [0.07, 0.5],
+    "fx_fy_source": "Derived from nominal left87x58FOV, not measured per-unit intrinsics.",
+    "principal_point": "image center; no per-unit distortion available",
+    "right_depth_consistency_tolerance_m": 0.0015,
+    "disparity_quantum_px": 0.03125,
+    "depth_output_unit_m": 0.0001,
+    "temporal_disparity_sigma_px": 0.03,
+    "fixed_pattern_disparity_sigma_px": 0.02,
+    "per_trial_depth_scale_bias_limit": 0.002,
+    "random_dropout_probability": 0.001,
+    "noise_enabled": true,
+    "noise_note": "Explicit nominal simulation assumptions; not a measured D405 noise calibration or a claim that spec maxima equal standard deviations.",
+    "housing_center_mujoco_camera_xyz_m": [0.009, 0, 0.0078],
+    "housing_note": "Official ROS nominal collision box; own optical rays exclude only their camera attachment body as an aperture abstraction. Actual S1 palm/fingers remain ray and RGBD occluders.",
+    "timing_note": "Ideal synchronized60Hz snapshots processed every3frames at20Hz; unused intermediate frames are not rendered. USB transfer latency and exposure blur not modelled.",
+    "limitations": "Geometric stereo-visibility/depth proxy, not the proprietary stereo matcher. Texture/lighting/reflectivity fill failures are not reproduced. Camera-to-S1 mounting remains provisional."
+  }
+}
